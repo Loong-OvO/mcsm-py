@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!mcsm.py
+!config.example.toml
+!requirements.txt
+!test_mcsm.py
+!SKILL.md

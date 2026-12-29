@@ -1,0 +1,13 @@
+# Copy to ~/.config/mcsm-py/config.toml and chmod 600. Prefer MCSM_API_KEY.
+panel_url = "https://panel.example.com"
+api_key = ""
+
+# Optional. Use the node UUID from `mcsm nodes`, NOT an instance UUID.
+[nodes]
+"YOUR_NODE_UUID" = "https://daemon.example.com"
+
+# Optional. Use an instance UUID from `mcsm list`.
+[games.YOUR_INSTANCE_UUID]
+edition = "java" # java or bedrock
+host = "play.example.com"
+port = 25565
